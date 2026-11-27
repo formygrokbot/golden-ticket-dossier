@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#140d18">
+  <meta name="color-scheme" content="dark">
+  <title>The Golden Ticket — Cast Dossier (Spoiler-Free)</title>
+  <meta name="description" content="A spoiler-free investigation of all 24 contestants on Netflix’s Wonka’s The Golden Ticket. Safe at episode 2. Are they actors, rich, or connected?">
+  <meta property="og:title" content="The Golden Ticket — Cast Dossier (Spoiler-Free)">
+  <meta property="og:description" content="Investigating the 24 contestants. 100% spoiler-free — safe at episode 2.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="./og-share.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="The Golden Ticket — Cast Dossier (Spoiler-Free)">
+  <meta name="twitter:description" content="Investigating the 24 contestants. 100% spoiler-free — safe at episode 2.">
+  <meta name="twitter:image" content="./og-share.jpg">
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <a class="skip" href="#dossier">Skip to dossier</a>
+
+  <header class="hero">
+    <div class="hero-inner">
+      <p class="spoiler-pill" role="status">100% Spoiler-Free · Safe at Episode 2</p>
+      <p class="kicker">A private investigation dossier</p>
+      <h1>The Golden Ticket <em>Cast Dossier</em></h1>
+      <p class="dek">Investigating the “Are they actors, rich, or connected?” hypothesis across all 24 contestants (12 pairs).</p>
+    </div>
+  </header>
+
+  <section class="exec" aria-label="Executive verdict">
+    <div class="stats" id="stats">
+      <div class="stat">
+        <span class="stat-num">24</span>
+        <span class="stat-label">Contestants in 12 pairs</span>
+      </div>
+      <div class="stat">
+        <span class="stat-num" id="stat-high">5</span>
+        <span class="stat-label">High suspicion (4–5/5)</span>
+      </div>
+      <div class="stat">
+        <span class="stat-num" id="stat-media">14</span>
+        <span class="stat-label">Performers / creators / media</span>
+      </div>
+      <div class="stat">
+        <span class="stat-num">0</span>
+        <span class="stat-label">Confirmed Netflix / Eureka plants</span>
+      </div>
+    </div>
+
+    <div class="split">
+      <article class="callout ticket">
+        <h2>Who actually owns Wonka?</h2>
+        <p><strong>Not Disney.</strong> Netflix bought The Roald Dahl Story Company in 2021 and hired Eureka Productions (a Fremantle company) to produce the show. Warner Bros. separately holds the theatrical movie rights.</p>
+      </article>
+      <article class="callout ticket">
+        <h2>Did the hunch hold up?</h2>
+        <ul>
+          <li><strong>Yes on wealth, entertainment, and creators.</strong> A striking number of contestants come from high-income careers, entertainment-industry families, or influencer/creator work — including studio marketing, a Miss America and Johnny Cash family line, the daughter of music-manager Johnny Wright, a Newport Coast merchandising-executive household, and a theatre-chain foundation family.</li>
+          <li><strong>No secret Netflix or Eureka plants turned up.</strong> Nobody in the 24 was found to work for Netflix, Eureka Productions, Fremantle, or the Roald Dahl Story Company. The closest ties are adjacent (studio marketing, merch, theatres, performing) — not planted by this production.</li>
+          <li><strong>Genuine everyday people are mixed in.</strong> Alongside the flashy houses: a roofer and a phlebotomist from a small Montana town, a Kannapolis general contractor, a special-education teacher, corporate regulars, and several low-profile retirees and homemakers.</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <div class="controls-wrap" id="controls">
+    <div class="controls">
+      <div class="view-toggle" role="group" aria-label="Dossier layout">
+        <button type="button" id="btn-pairs" class="toggle is-on" aria-pressed="true">Show Pairs (1–12)</button>
+        <button type="button" id="btn-ranked" class="toggle" aria-pressed="false">Ranked by Suspicion</button>
+      </div>
+      <div class="filters" id="filters" role="group" aria-label="Filter contestants">
+        <button type="button" class="pill is-on" data-filter="all">All (24)</button>
+        <button type="button" class="pill" data-filter="high">High Suspicion (4–5)</button>
+        <button type="button" class="pill" data-filter="performer">Actors / Performers / Media</button>
+        <button type="button" class="pill" data-filter="wealth">Wealth / High-Income</button>
+        <button type="button" class="pill" data-filter="regular">Regular Folks</button>
+        <button type="button" class="pill" data-filter="tea">Has Tea / Buzz</button>
+      </div>
+      <label class="search">
+        <span class="sr-only">Search by name, job, hometown, company, or tea</span>
+        <input type="search" id="search" placeholder="Search names, jobs, hometowns, companies, or tea…" autocomplete="off">
+      </label>
+    </div>
+  </div>
+
+  <main id="dossier" class="dossier" aria-live="polite">
+    <p class="loading">Unwrapping the golden tickets…</p>
+  </main>
+
+  <footer class="site-foot">
+    <p>Spoiler-free research dossier for personal use. Official portraits: <strong>Netflix / Justin Bettman</strong> (Tudum, Sept. 30, 2026). Not affiliated with Netflix, Eureka Productions, Fremantle, or the Roald Dahl Story Company.</p>
+  </footer>
+
+  <script src="./app.js"></script>
+</body>
+</html>
